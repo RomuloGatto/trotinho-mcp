@@ -1,0 +1,11 @@
+{
+  "name": "trotinho",
+  "displayName": "Trotinho",
+  "description": "Create and share runnable interval workouts with Trotinho.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Miau Labs"
+  },
+  "homepage": "https://trotinho.com/",
+  "repository": "https://github.com/RomuloGatto/trotinho-mcp"
+}
